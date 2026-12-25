@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" width="1000" height="330" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">How the policy fits together</title>
+<desc id="d">UK law, guidance and standards feed into the policy, which is put into practice through training, monitoring and auditing.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="1000" height="330" rx="12" fill="#ffffff"/>
+<rect x="24" y="30" width="270" height="120" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="2"/>
+<text x="159.0" y="65.0" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2328">UK law and guidance</text>
+<text x="159.0" y="87.0" text-anchor="middle" font-size="14" fill="#424a53">UK GDPR, DPA 2018, PECR</text>
+<text x="159.0" y="107.0" text-anchor="middle" font-size="14" fill="#424a53">Computer Misuse Act 1990</text>
+<text x="159.0" y="127.0" text-anchor="middle" font-size="14" fill="#424a53">ICO guidance</text>
+<rect x="24" y="180" width="270" height="120" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="2"/>
+<text x="159.0" y="215.0" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2328">Standards</text>
+<text x="159.0" y="237.0" text-anchor="middle" font-size="14" fill="#424a53">ISO/IEC 27001, ISO 22301</text>
+<text x="159.0" y="257.0" text-anchor="middle" font-size="14" fill="#424a53">ISO 31000, NIST SP 800-30</text>
+<text x="159.0" y="277.0" text-anchor="middle" font-size="14" fill="#424a53">PCI-DSS</text>
+<rect x="400" y="75" width="230" height="180" rx="8" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<text x="515.0" y="120.0" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2328">The policy</text>
+<text x="515.0" y="142.0" text-anchor="middle" font-size="14" fill="#424a53">Roles and records</text>
+<text x="515.0" y="162.0" text-anchor="middle" font-size="14" fill="#424a53">Retention and disposal</text>
+<text x="515.0" y="182.0" text-anchor="middle" font-size="14" fill="#424a53">Risk and continuity</text>
+<text x="515.0" y="202.0" text-anchor="middle" font-size="14" fill="#424a53">Disaster recovery</text>
+<text x="515.0" y="222.0" text-anchor="middle" font-size="14" fill="#424a53">Ethics</text>
+<rect x="740" y="24" width="236" height="80" rx="8" fill="#fff8c5" stroke="#9a6700" stroke-width="2"/>
+<text x="858.0" y="59.0" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2328">1. Training</text>
+<text x="858.0" y="81.0" text-anchor="middle" font-size="14" fill="#424a53">Mandatory for all staff</text>
+<rect x="740" y="122" width="236" height="80" rx="8" fill="#fff8c5" stroke="#9a6700" stroke-width="2"/>
+<text x="858.0" y="157.0" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2328">2. Monitoring</text>
+<text x="858.0" y="179.0" text-anchor="middle" font-size="14" fill="#424a53">Real-time alerts</text>
+<rect x="740" y="220" width="236" height="80" rx="8" fill="#fff8c5" stroke="#9a6700" stroke-width="2"/>
+<text x="858.0" y="255.0" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2328">3. Auditing</text>
+<text x="858.0" y="277.0" text-anchor="middle" font-size="14" fill="#424a53">Quarterly and yearly</text>
+<path d="M294 90L397 135" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<path d="M294 240L397 195" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<path d="M630 120L737 66" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<path d="M630 165L737 163" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<path d="M630 210L737 258" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+</svg>
